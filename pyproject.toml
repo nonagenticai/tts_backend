@@ -6,7 +6,7 @@ description = "TTS (text-to-speech) inference backend for Apple Silicon — Koko
 requires-python = ">=3.14"
 dependencies = [
     # CI audit fixes for the already-present torch/build transitive dependencies.
-    "filelock>=4.2.1",
+    "filelock>=4.3.0",
     "setuptools>=84.1.0",
     "fastapi>=0.115.0",
     "uvicorn[standard]>=0.32.0",
