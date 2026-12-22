@@ -87,7 +87,7 @@ dependencies = [
     "kokoro>=0.9.4 ; sys_platform == 'darwin'",
     "onnxruntime>=1.20.0 ; sys_platform == 'darwin'",
     "torch>=2.13.0 ; sys_platform == 'darwin'",
-    "transformers>=5.10.0 ; sys_platform == 'darwin'",
+    "transformers>=5.25.0 ; sys_platform == 'darwin'",
     # misaki is kokoro's real dictionary G2P (feeds kokoro.create(is_phonemes=True)
     # via services/g2p.py). Pulls spaCy + num2words; darwin-gated like the engines.
     "misaki[en]>=0.9.4 ; sys_platform == 'darwin'",
